@@ -1,0 +1,4527 @@
+
+/* ==================================
+   THINKPAS - MAIN STYLESHEET
+================================== */
+
+:root {
+    --navy: #142D4E;
+    --blue: #3F72AF;
+    --light-blue: #DBE2EF;
+    --background: #F4F7FB;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--navy);
+    margin: 0;
+}
+
+/* ===== THINKPAS LOGIN ===== */
+
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: var(--background);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(20,45,78,.12);
+}
+
+.login-left {
+    display: flex;
+    flex-direction: column;
+    padding: 45px;
+    color: white;
+    background: linear-gradient(150deg, #142D4E, #24558B, #3F72AF);
+}
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-brand i {
+    font-size: 35px;
+}
+
+.login-brand h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.login-brand small {
+    font-size: 10px;
+}
+
+.login-intro {
+    margin-top: 75px;
+}
+
+.login-label {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 20px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.login-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.intro-line {
+    width: 45px;
+    height: 3px;
+    background: white;
+    margin: 20px 0;
+}
+
+.login-intro p {
+    max-width: 300px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.login-photo {
+    margin: auto -45px -45px;
+    height: 150px;
+    display: flex;
+    align-items: end;
+    gap: 10px;
+    padding: 20px 45px;
+    background: linear-gradient(0deg, rgba(20,45,78,.6), transparent);
+    font-size: 12px;
+}
+
+.login-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background: white;
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 350px;
+}
+
+.welcome-heading {
+    margin-bottom: 35px;
+}
+
+.welcome-heading h2 {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.welcome-heading p {
+    font-size: 13px;
+    color: #8994A4;
+}
+
+.login-right .form-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.login-input {
+    border: 1px solid #DCE3ED;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.login-input .input-group-text {
+    background: white;
+    border: none;
+    color: var(--blue);
+}
+
+.login-input .form-control {
+    border: none;
+    box-shadow: none;
+    padding: 12px 8px;
+    font-size: 13px;
+}
+
+.login-input:focus-within {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(63,114,175,.1);
+}
+
+.password-toggle {
+    cursor: pointer;
+}
+
+.btn-login {
+    background: linear-gradient(90deg, #3F72AF, #2464B5);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn-login:hover {
+    background: var(--navy);
+    color: white;
+}
+
+.login-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 45px;
+    color: var(--navy);
+}
+
+.login-footer > i {
+    font-size: 25px;
+}
+
+.login-footer div {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-footer strong {
+    font-size: 10px;
+}
+
+.login-footer small {
+    font-size: 9px;
+    color: #8490A0;
+}
+
+@media (max-width: 768px) {
+    .login-wrapper {
+        padding: 15px;
+    }
+
+    .login-container {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .login-left {
+        min-height: 370px;
+        padding: 30px;
+    }
+
+    .login-intro {
+        margin-top: 40px;
+    }
+
+    .login-intro h1 {
+        font-size: 30px;
+    }
+
+    .login-photo {
+        margin: auto -30px -30px;
+        height: 100px;
+        padding: 15px 30px;
+    }
+
+    .login-right {
+        padding: 40px 30px;
+    }
+}
+
+/* =========================================
+   THINKPAS - DASHBOARD PETUGAS
+========================================= */
+
+.thinkpas-dashboard {
+    --tp-navy: #142D4E;
+    --tp-blue: #3F72AF;
+    --tp-light: #DBE2EF;
+    --tp-bg: #F4F7FB;
+
+    min-height: 100vh;
+    display: flex;
+    background: var(--tp-bg);
+    color: var(--tp-navy);
+    font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 235px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, #142D4E, #2869AD);
+    color: white;
+    padding: 22px 0;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 18px 28px;
+}
+
+.brand-icon {
+    font-size: 27px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-text strong {
+    font-size: 21px;
+    font-style: italic;
+}
+
+.brand-text small {
+    font-size: 9px;
+}
+
+.sidebar-label {
+    padding: 0 20px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-link {
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    width: 100%;
+    transition: .2s;
+}
+
+.menu-link i {
+    font-size: 15px;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #3F72AF;
+    color: white;
+}
+
+.sidebar-logout {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.25);
+}
+
+/* MAIN CONTENT */
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: 28px;
+}
+
+/* HEADER */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0 0 4px;
+    color: var(--tp-navy);
+}
+
+.breadcrumb-text {
+    font-size: 12px;
+    color: #52647C;
+}
+
+.breadcrumb-text span {
+    color: var(--tp-blue);
+}
+
+.header-profile {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.notification-button {
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: white;
+    color: var(--tp-navy);
+    font-size: 19px;
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    top: 8px;
+    right: 9px;
+    background: #E34B4B;
+    border-radius: 50%;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: white;
+    padding: 7px 13px;
+    border-radius: 25px;
+}
+
+.profile-avatar {
+    font-size: 25px;
+}
+
+.profile-info strong {
+    display: block;
+    font-size: 11px;
+}
+
+.profile-info small {
+    display: block;
+    color: #738197;
+    font-size: 10px;
+}
+
+/* STATISTICS */
+
+.statistics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: white;
+    border: 1px solid #D9E0EA;
+    border-radius: 16px;
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 22px;
+}
+
+.icon-blue {
+    background: #D5E6FA;
+    color: #3F72AF;
+}
+
+.icon-light-blue {
+    background: #D5E6FA;
+    color: #3F72AF;
+}
+
+.icon-green {
+    background: #BDE5B6;
+    color: #4E9B45;
+}
+
+.icon-red {
+    background: #F1B6B6;
+    color: #B94242;
+}
+
+.stat-information span {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #52647C;
+}
+
+.stat-information strong {
+    display: block;
+    margin-top: 3px;
+    font-size: 23px;
+    line-height: 1.2;
+    color: var(--tp-navy);
+}
+
+/* DASHBOARD PANELS */
+
+.dashboard-widgets {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 15px;
+    align-items: stretch;
+}
+
+.dashboard-panel {
+    background: white;
+    border: 1px solid #D9E0EA;
+    border-radius: 17px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.panel-heading {
+    padding: 17px 19px;
+    border-bottom: 1px solid #E1E5EC;
+}
+
+.panel-heading h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--tp-navy);
+}
+
+.panel-heading i {
+    font-size: 19px;
+}
+
+/* SCHEDULE LIST */
+
+.schedule-item {
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 13px;
+    border-bottom: 1px solid #E1E5EC;
+}
+
+.client-icon {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: #D5E6FA;
+    border: 1px solid #C3D5EA;
+    font-size: 18px;
+}
+
+.client-code {
+    flex-shrink: 0;
+    padding: 7px 8px;
+    border-radius: 6px;
+    background: #D5E6FA;
+    border: 1px solid #C3D5EA;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.schedule-item strong {
+    flex: 1;
+    font-size: 11px;
+    font-weight: 600;
+    min-width: 0;
+}
+
+.schedule-time {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.schedule-time i {
+    font-size: 16px;
+}
+
+.panel-footer {
+    padding: 12px 16px;
+    text-align: right;
+}
+
+.panel-footer a {
+    color: var(--tp-blue);
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.panel-footer a:hover {
+    text-decoration: underline;
+}
+
+/* DONUT CHART */
+
+.chart-area {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    gap: 15px;
+}
+
+.donut-chart {
+    width: 155px;
+    height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: conic-gradient(
+        #4CAF20 0deg 288deg,
+        #EF3838 288deg 342deg,
+        #FFC94D 342deg 360deg
+    );
+}
+
+.donut-hole {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: white;
+}
+
+.chart-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+    max-width: 190px;
+    font-size: 11px;
+}
+
+.chart-legend div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.legend-green {
+    background: #4CAF20;
+}
+
+.legend-red {
+    background: #EF3838;
+}
+
+.legend-yellow {
+    background: #FFC94D;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-widgets {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .thinkpas-dashboard {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 15px 0;
+    }
+
+    .sidebar-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sidebar-logout {
+        margin-top: 10px;
+    }
+
+    .dashboard-main {
+        padding: 18px 12px;
+    }
+
+    .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .stat-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .stat-information span {
+        font-size: 10px;
+    }
+
+    .stat-information strong {
+        font-size: 19px;
+    }
+
+    .schedule-item {
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .schedule-item strong {
+        font-size: 10px;
+    }
+
+    .schedule-time {
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 390px) {
+    .schedule-time {
+        display: none;
+    }
+}
+
+/* =========================================
+   HALAMAN DATA PK
+========================================= */
+
+.pk-panel {
+    padding: 0;
+}
+
+.pk-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+}
+
+.pk-toolbar h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #142D4E;
+}
+
+.pk-toolbar p {
+    color: #718096;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+.pk-toolbar .btn {
+    background: #3F72AF;
+    border-color: #3F72AF;
+    border-radius: 9px;
+    font-size: 12px;
+    padding: 10px 15px;
+}
+
+.pk-table {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.pk-table thead th {
+    background: #F4F7FB;
+    color: #142D4E;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 14px;
+    white-space: nowrap;
+}
+
+.pk-table tbody td {
+    padding: 14px;
+    color: #34465E;
+}
+
+.pk-name {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 600;
+}
+
+.pk-name i {
+    font-size: 18px;
+    color: #3F72AF;
+}
+
+.pk-table .btn {
+    border-radius: 7px;
+}
+
+.pk-panel .pagination {
+    margin-bottom: 0;
+}
+
+.pk-panel .page-link {
+    color: #3F72AF;
+}
+
+.pk-panel .active > .page-link {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+@media (max-width: 700px) {
+    .pk-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* =========================================
+   HALAMAN DATA KLIEN
+========================================= */
+
+.client-panel {
+    padding: 0;
+    overflow: hidden;
+}
+
+.client-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+}
+
+.client-toolbar h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #142D4E;
+    margin-bottom: 5px;
+}
+
+.client-toolbar p {
+    font-size: 12px;
+    color: #718096;
+    margin: 0;
+}
+
+.client-toolbar .btn {
+    background: #3F72AF;
+    border-color: #3F72AF;
+    border-radius: 9px;
+    font-size: 12px;
+    padding: 10px 15px;
+    white-space: nowrap;
+}
+
+.client-filter {
+    display: flex;
+    gap: 10px;
+    padding: 0 22px 20px;
+    align-items: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex: 1;
+    min-width: 180px;
+    padding: 0 12px;
+    height: 40px;
+    background: #fff;
+    border: 1px solid #D9E0EA;
+    border-radius: 8px;
+    color: #718096;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 12px;
+    background: transparent;
+}
+
+.client-filter select {
+    width: 145px;
+    min-height: 40px;
+    font-size: 12px;
+}
+
+.client-filter .btn {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.client-table {
+    width: 100%;
+    margin-bottom: 0;
+    font-size: 12px;
+}
+
+.client-table thead th {
+    background: #F4F7FB;
+    color: #142D4E;
+    padding: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.client-table tbody td {
+    padding: 14px 15px;
+    color: #34465E;
+    vertical-align: middle;
+}
+
+.client-table tbody tr:hover {
+    background: #F8FAFD;
+}
+
+.client-table tbody td strong {
+    overflow-wrap: anywhere;
+}
+
+.client-code {
+    display: inline-block;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: #D5E6FA;
+    color: #142D4E;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-active {
+    background: #DDF3D9;
+    color: #36812E;
+}
+
+.status-inactive {
+    background: #FCE8CE;
+    color: #A56B1C;
+}
+
+.status-finished {
+    background: #DDE6F3;
+    color: #3F72AF;
+}
+
+/* TOMBOL AKSI DETAIL, EDIT, HAPUS */
+
+.client-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.client-actions .btn {
+    width: 38px;
+    height: 36px;
+    min-width: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    border-radius: 8px;
+    font-size: 15px;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.client-actions .btn i {
+    display: inline-block;
+    line-height: 1;
+}
+
+/* PAGINATION */
+
+.client-panel .pagination {
+    margin-bottom: 0;
+}
+
+.client-panel .page-link {
+    color: #3F72AF;
+}
+
+.client-panel .active > .page-link {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .client-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .client-filter {
+        flex-wrap: wrap;
+    }
+
+    .search-box {
+        flex-basis: 100%;
+    }
+
+    .client-table {
+        min-width: 850px;
+    }
+}
+
+/* =========================================
+   FORM TAMBAH KLIEN
+========================================= */
+
+.form-client-panel {
+    padding: 0;
+}
+
+.form-client-heading {
+    padding: 22px;
+    border-bottom: 1px solid #E1E5EC;
+}
+
+.form-client-heading h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #142D4E;
+}
+
+.form-client-heading h2 i {
+    color: #3F72AF;
+    margin-right: 7px;
+}
+
+.form-client-heading p {
+    font-size: 12px;
+    color: #718096;
+    margin: 0;
+}
+
+.client-form-body {
+    padding: 24px;
+}
+
+.form-section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #142D4E;
+    padding-bottom: 10px;
+    margin-bottom: 17px;
+    border-bottom: 1px solid #DBE2EF;
+}
+
+.client-form-body .form-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #34465E;
+    margin-bottom: 7px;
+}
+
+.client-form-body .form-label span,
+.form-required-note span {
+    color: #DC4545;
+}
+
+.client-form-body .form-control,
+.client-form-body .form-select {
+    min-height: 42px;
+    border-color: #D9E0EA;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.client-form-body textarea.form-control {
+    min-height: auto;
+}
+
+.client-form-body .form-control:focus,
+.client-form-body .form-select:focus {
+    border-color: #3F72AF;
+    box-shadow: 0 0 0 3px rgba(63,114,175,.12);
+}
+
+.form-required-note {
+    font-size: 11px;
+    color: #718096;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.form-client-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 9px;
+    padding: 17px 24px;
+    border-top: 1px solid #E1E5EC;
+}
+
+.form-client-footer .btn {
+    border-radius: 8px;
+    font-size: 12px;
+    padding: 10px 15px;
+}
+
+.form-client-footer .btn-primary {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+@media (max-width: 576px) {
+    .client-form-body {
+        padding: 17px;
+    }
+
+    .form-client-footer {
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+/* =========================================
+   DETAIL DATA KLIEN
+========================================= */
+
+.detail-client-panel {
+    padding: 0;
+}
+
+.detail-client-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 24px;
+    border-bottom: 1px solid #E1E5EC;
+}
+
+.detail-avatar {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #D5E6FA;
+    color: #3F72AF;
+    border-radius: 15px;
+    font-size: 30px;
+}
+
+.detail-client-name {
+    flex: 1;
+}
+
+.detail-client-name h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #142D4E;
+    margin-bottom: 5px;
+}
+
+.detail-client-name span {
+    font-size: 12px;
+    color: #718096;
+}
+
+.detail-status {
+    align-self: flex-start;
+}
+
+.detail-client-body {
+    padding: 24px;
+}
+
+.detail-section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #142D4E;
+    padding-bottom: 12px;
+    margin-bottom: 17px;
+    border-bottom: 1px solid #DBE2EF;
+}
+
+.detail-section-title i {
+    color: #3F72AF;
+    margin-right: 7px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.detail-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.detail-field span {
+    font-size: 11px;
+    color: #718096;
+}
+
+.detail-field strong {
+    font-size: 13px;
+    font-weight: 600;
+    color: #34465E;
+    overflow-wrap: anywhere;
+}
+
+.detail-full {
+    grid-column: 1 / -1;
+}
+
+.detail-client-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 17px 24px;
+    border-top: 1px solid #E1E5EC;
+}
+
+.detail-client-footer .btn {
+    font-size: 12px;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.detail-client-footer .btn-primary {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+@media (max-width: 576px) {
+    .detail-client-heading {
+        flex-wrap: wrap;
+        padding: 17px;
+    }
+
+    .detail-client-body {
+        padding: 17px;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-full {
+        grid-column: auto;
+    }
+
+    .detail-client-footer {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+}
+
+/* =========================================
+   MODAL KONFIRMASI HAPUS KLIEN
+========================================= */
+
+.delete-modal {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(20, 45, 78, .18);
+}
+
+.delete-modal .modal-header {
+    padding: 18px 20px 0;
+}
+
+.delete-icon {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #FCE8E8;
+    color: #DC4545;
+    font-size: 34px;
+}
+
+.delete-modal h2 {
+    color: #142D4E;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.delete-description {
+    color: #64748B;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.delete-description strong {
+    color: #142D4E;
+}
+
+.delete-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.delete-actions .btn {
+    min-width: 125px;
+    padding: 11px 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.delete-actions .btn-danger {
+    background: #DC4545;
+    border-color: #DC4545;
+}
+
+.delete-actions .btn-danger:hover {
+    background: #BD3030;
+}
+
+@media (max-width: 450px) {
+    .delete-actions {
+        flex-direction: column;
+    }
+
+    .delete-actions .btn {
+        width: 100%;
+    }
+}
+/* DASHBOARD DINAMIS */
+
+.dashboard-stat-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.dashboard-stat-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(20, 45, 78, 0.08);
+}
+
+.stat-card {
+    transition: all 0.2s ease;
+}
+
+.empty-schedule {
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #718096;
+    text-align: center;
+    padding: 25px;
+}
+
+.empty-schedule i {
+    font-size: 35px;
+    color: #9BB5D4;
+    margin-bottom: 12px;
+}
+
+.empty-schedule p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.chart-legend div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.chart-legend strong {
+    margin-left: auto;
+    color: #142D4E;
+}
+
+/* =========================================
+   FORM TAMBAH JADWAL WAJIB LAPOR
+========================================= */
+
+.schedule-form-panel {
+    background: #fff;
+    border: 1px solid #D9E0EA;
+    border-radius: 16px;
+    padding: 25px;
+    max-width: 950px;
+}
+
+.schedule-form-heading {
+    border-bottom: 1px solid #E7ECF2;
+    padding-bottom: 18px;
+    margin-bottom: 25px;
+}
+
+.schedule-form-heading h2 {
+    font-size: 20px;
+    color: #142D4E;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.schedule-form-heading p {
+    color: #718096;
+    font-size: 13px;
+    margin: 0;
+}
+
+.schedule-form-panel .form-label {
+    color: #142D4E;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.schedule-form-panel .form-control,
+.schedule-form-panel .form-select {
+    min-height: 44px;
+    border: 1px solid #D9E0EA;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.schedule-form-panel textarea.form-control {
+    min-height: 110px;
+}
+
+.schedule-form-panel .form-control:focus,
+.schedule-form-panel .form-select:focus {
+    border-color: #3F72AF;
+    box-shadow: 0 0 0 3px rgba(63, 114, 175, 0.12);
+}
+
+.schedule-form-note {
+    padding: 13px 15px;
+    background: #F0F6FD;
+    color: #3F72AF;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.schedule-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-top: 1px solid #E7ECF2;
+    padding-top: 20px;
+}
+
+.schedule-form-actions .btn {
+    min-width: 120px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.schedule-form-actions .btn-primary {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+/* =========================================
+   THINKPAS - HALAMAN JADWAL WAJIB LAPOR
+========================================= */
+
+.schedule-content {
+    padding: 28px;
+}
+
+.schedule-panel {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 3px 15px rgba(20, 45, 78, 0.05);
+}
+
+.schedule-panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.schedule-panel-header h5 {
+    color: #142D4E;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.schedule-panel-header p {
+    color: #8994a5;
+    font-size: 13px;
+    margin: 0;
+}
+
+.btn-add-schedule {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 17px;
+    background: #142D4E;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-add-schedule:hover {
+    background: #3F72AF;
+    color: #ffffff;
+}
+
+
+/* TAB TABEL DAN KALENDER */
+
+.schedule-tabs {
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid #e9edf3;
+    margin-bottom: 22px;
+}
+
+.schedule-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 5px;
+    border: none;
+    background: transparent;
+    color: #8994a5;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+}
+
+.schedule-tab.active {
+    color: #142D4E;
+    font-weight: 700;
+    border-bottom-color: #3F72AF;
+}
+
+
+/* FILTER */
+
+.schedule-filter {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.filter-search {
+    position: relative;
+    flex: 1;
+    min-width: 220px;
+}
+
+.filter-search i {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8994a5;
+}
+
+.filter-search input {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px 0 38px;
+    border: 1px solid #e1e6ee;
+    border-radius: 8px;
+    outline: none;
+    font-size: 13px;
+}
+
+.filter-search input:focus,
+.filter-item input:focus,
+.filter-item select:focus {
+    border-color: #3F72AF;
+    box-shadow: 0 0 0 3px rgba(63, 114, 175, 0.10);
+}
+
+.filter-item input,
+.filter-item select {
+    height: 42px;
+    min-width: 145px;
+    padding: 0 11px;
+    border: 1px solid #e1e6ee;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #526176;
+    font-size: 13px;
+    outline: none;
+}
+
+.btn-filter {
+    height: 42px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 8px;
+    background: #3F72AF;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-filter:hover {
+    background: #142D4E;
+}
+
+.btn-reset {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    padding: 0 14px;
+    color: #64748b;
+    border: 1px solid #e1e6ee;
+    border-radius: 8px;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.btn-reset:hover {
+    background: #f4f7fb;
+    color: #142D4E;
+}
+
+
+/* TABEL */
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.schedule-table thead {
+    background: #f4f7fb;
+}
+
+.schedule-table th {
+    padding: 15px 14px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.schedule-table td {
+    padding: 16px 14px;
+    color: #475569;
+    font-size: 13px;
+    border-bottom: 1px solid #edf0f5;
+    vertical-align: middle;
+}
+
+.schedule-table tbody tr:hover {
+    background: #fafcff;
+}
+
+.schedule-table td strong {
+    display: block;
+    color: #142D4E;
+    font-weight: 600;
+}
+
+.table-subtitle {
+    display: block;
+    margin-top: 5px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+
+/* STATUS */
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-active {
+    background: #e7f5ec;
+    color: #26834b;
+}
+
+.status-rescheduled {
+    background: #fff4df;
+    color: #b7791f;
+}
+
+.status-cancelled {
+    background: #feecec;
+    color: #d14343;
+}
+
+
+/* TOMBOL AKSI */
+
+.schedule-actions {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.schedule-actions form {
+    margin: 0;
+}
+
+.action-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 31px;
+    height: 31px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.action-detail {
+    background: #eaf2fc;
+    color: #3F72AF;
+}
+
+.action-edit {
+    background: #fff4df;
+    color: #b7791f;
+}
+
+.action-delete {
+    background: #feecec;
+    color: #d14343;
+}
+
+.action-button:hover {
+    opacity: 0.75;
+}
+
+
+/* DATA KOSONG */
+
+.empty-data {
+    text-align: center !important;
+    padding: 45px 15px !important;
+    color: #94a3b8 !important;
+}
+
+.empty-data i {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.empty-data p {
+    margin: 0;
+}
+
+
+/* PAGINATION */
+
+.schedule-pagination {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.schedule-pagination nav {
+    display: flex;
+}
+
+
+/* KALENDER */
+
+.calendar-placeholder {
+    padding: 65px 20px;
+    text-align: center;
+    color: #8994a5;
+}
+
+.calendar-placeholder i {
+    font-size: 45px;
+    color: #3F72AF;
+}
+
+.calendar-placeholder h5 {
+    margin-top: 15px;
+    color: #142D4E;
+    font-weight: 700;
+}
+
+.calendar-placeholder p {
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .schedule-content {
+        padding: 15px;
+    }
+
+    .schedule-panel {
+        padding: 17px;
+    }
+
+    .schedule-panel-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .schedule-filter {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .filter-search,
+    .filter-item,
+    .filter-item input,
+    .filter-item select,
+    .btn-filter,
+    .btn-reset {
+        width: 100%;
+    }
+
+    .schedule-tabs {
+        gap: 18px;
+    }
+}
+/* =========================================
+   SHARED LAYOUT THINKPAS
+========================================= */
+
+.thinkpas-dashboard {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background: #F4F7FB;
+}
+
+.thinkpas-dashboard > .sidebar {
+    width: 235px;
+    min-width: 235px;
+    min-height: 100vh;
+    flex-shrink: 0;
+}
+
+.thinkpas-dashboard > .dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: 0 30px 30px;
+    background: #F4F7FB;
+}
+
+/* LOGO THINKPAS */
+.sidebar-brand {
+    width: 100%;
+    height: 145px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 5px 25px;
+    overflow: visible;
+}
+
+.thinkpas-logo {
+    display: block;
+    width: 280px;
+    max-width: none;
+    height: 125px;
+    object-fit: contain;
+    transform: scale(1.15);
+}
+.dashboard-header {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .thinkpas-dashboard > .sidebar {
+        width: 75px;
+        min-width: 75px;
+    }
+
+    .thinkpas-dashboard > .dashboard-main {
+        padding: 0 15px 20px;
+    }
+}
+/* PERBAIKAN JARAK KONTEN DASHBOARD */
+.thinkpas-dashboard .dashboard-main {
+    padding: 45px 30px 30px !important;
+}
+
+.thinkpas-dashboard .dashboard-header {
+    margin-top: 15px !important;
+    margin-bottom: 40px !important;
+}
+
+.thinkpas-dashboard .statistics-grid {
+    margin-bottom: 35px !important;
+}
+
+/* =========================================
+   THINKPAS - DASHBOARD COMPACT
+   Khusus halaman Dashboard Petugas
+========================================= */
+
+/* Area utama */
+.thinkpas-dashboard .dashboard-main {
+    padding: 16px 25px 20px !important;
+}
+
+/* Header */
+.thinkpas-dashboard .dashboard-header {
+    margin-top: 5px !important;
+    margin-bottom: 18px !important;
+}
+
+.thinkpas-dashboard .dashboard-header h1 {
+    font-size: 21px;
+}
+
+.thinkpas-dashboard .header-profile {
+    gap: 12px;
+}
+
+/* Statistik */
+.thinkpas-dashboard .statistics-grid {
+    gap: 12px;
+    margin-bottom: 18px !important;
+}
+
+.thinkpas-dashboard .stat-card {
+    min-height: 74px;
+    padding: 11px 13px;
+    border-radius: 12px;
+    gap: 10px;
+}
+
+.thinkpas-dashboard .stat-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.thinkpas-dashboard .stat-information span {
+    font-size: 10px;
+}
+
+.thinkpas-dashboard .stat-information strong {
+    font-size: 21px;
+    margin-top: 2px;
+}
+
+/* Panel dashboard */
+.thinkpas-dashboard .dashboard-widgets {
+    gap: 14px;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: stretch;
+}
+
+.thinkpas-dashboard .dashboard-panel {
+    border-radius: 13px;
+}
+
+.thinkpas-dashboard .panel-heading {
+    padding: 13px 16px;
+}
+
+.thinkpas-dashboard .panel-heading h2 {
+    font-size: 13px;
+    gap: 8px;
+}
+
+.thinkpas-dashboard .panel-heading i {
+    font-size: 16px;
+}
+
+/* Daftar jadwal */
+.thinkpas-dashboard .schedule-list {
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.thinkpas-dashboard .schedule-item {
+    min-height: 47px;
+    padding: 7px 11px;
+    gap: 8px;
+}
+
+.thinkpas-dashboard .client-icon {
+    width: 29px;
+    height: 29px;
+    font-size: 15px;
+}
+
+.thinkpas-dashboard .client-code {
+    padding: 5px 7px;
+    font-size: 9px;
+}
+
+.thinkpas-dashboard .schedule-item strong {
+    font-size: 10px;
+}
+
+.thinkpas-dashboard .schedule-time {
+    font-size: 10px;
+}
+
+.thinkpas-dashboard .schedule-time i {
+    font-size: 13px;
+}
+
+.thinkpas-dashboard .empty-schedule {
+    min-height: 125px;
+    padding: 15px;
+}
+
+.thinkpas-dashboard .empty-schedule i {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.thinkpas-dashboard .empty-schedule p {
+    font-size: 11px;
+}
+
+.thinkpas-dashboard .panel-footer {
+    padding: 9px 13px;
+}
+
+/* Grafik pelaporan */
+.thinkpas-dashboard .chart-area {
+    min-height: 0;
+    padding: 16px 14px;
+    gap: 12px;
+}
+
+.thinkpas-dashboard .donut-chart {
+    width: 125px;
+    height: 125px;
+    flex-shrink: 0;
+}
+
+.thinkpas-dashboard .donut-hole {
+    width: 58px;
+    height: 58px;
+}
+
+.thinkpas-dashboard .chart-legend {
+    max-width: 210px;
+    gap: 7px;
+    font-size: 10px;
+}
+
+.thinkpas-dashboard .legend-dot {
+    width: 9px;
+    height: 9px;
+}
+
+/* Tampilan laptop kecil dan tablet */
+@media (max-width: 1000px) {
+    .thinkpas-dashboard .dashboard-main {
+        padding: 16px !important;
+    }
+
+    .thinkpas-dashboard .dashboard-widgets {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+    .thinkpas-dashboard .statistics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .thinkpas-dashboard .dashboard-header {
+        margin-bottom: 18px !important;
+    }
+
+    .thinkpas-dashboard .schedule-list {
+        max-height: 300px;
+    }
+}
+/* =========================================
+   PERBAIKAN POSISI LOGO SIDEBAR THINKPAS
+========================================= */
+
+.thinkpas-dashboard .sidebar-brand {
+    height: 115px !important;
+    min-height: 115px !important;
+    padding: 10px 15px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.thinkpas-dashboard .thinkpas-logo {
+    width: 250px !important;
+    height: 105px !important;
+    transform: scale(1) !important;
+    object-fit: contain;
+}
+
+/* =========================================
+   THINKPAS - KALENDER JADWAL WAJIB LAPOR
+========================================= */
+
+.calendar-container {
+    background: #ffffff;
+    padding: 22px;
+    border: 1px solid #e5eaf1;
+    border-radius: 14px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.calendar-header h5 {
+    color: #142D4E;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.calendar-header p {
+    color: #7b8798;
+    font-size: 12px;
+    margin: 0;
+}
+
+.calendar-navigation {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.calendar-navigation strong {
+    color: #142D4E;
+    font-size: 14px;
+    min-width: 125px;
+    text-align: center;
+}
+
+.calendar-navigation button {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #dbe2ef;
+    background: #ffffff;
+    color: #142D4E;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.calendar-navigation button:hover {
+    background: #142D4E;
+    color: #ffffff;
+}
+
+.calendar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 18px;
+    font-size: 11px;
+    color: #667085;
+}
+
+.calendar-legend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.calendar-legend i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.legend-active {
+    background: #3F72AF;
+}
+
+.legend-done {
+    background: #36A879;
+}
+
+.legend-cancelled {
+    background: #D9534F;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 1px solid #e9edf3;
+    border-left: 1px solid #e9edf3;
+}
+
+.calendar-grid > div {
+    min-height: 85px;
+    padding: 10px;
+    border-right: 1px solid #e9edf3;
+    border-bottom: 1px solid #e9edf3;
+    background: #ffffff;
+    font-size: 12px;
+}
+
+.calendar-grid > div:nth-child(-n+7) {
+    min-height: auto;
+    background: #f4f7fb;
+    color: #142D4E;
+    font-weight: 700;
+    text-align: center;
+    padding: 11px 5px;
+}
+
+.calendar-detail {
+    margin-top: 20px;
+    padding: 16px;
+    background: #f4f7fb;
+    border-radius: 10px;
+}
+
+.calendar-detail h6 {
+    color: #142D4E;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.calendar-detail p {
+    color: #7b8798;
+    font-size: 11px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+    .calendar-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .calendar-grid > div {
+        min-height: 65px;
+        padding: 5px;
+    }
+}
+.calendar-date {
+    cursor: pointer;
+    color: #142D4E;
+    transition: background 0.2s;
+}
+
+.calendar-date:hover {
+    background: #edf3fb;
+}
+
+.calendar-date.today {
+    background: #e7effa;
+    font-weight: 700;
+}
+
+.calendar-date.selected {
+    background: #dbe2ef;
+    outline: 2px solid #3F72AF;
+    outline-offset: -2px;
+}
+
+.calendar-empty {
+    background: #fafbfc !important;
+}
+.calendar-indicator {
+    display: inline-block;
+    margin-top: 9px;
+    padding: 4px 7px;
+    background: #e7effa;
+    color: #3F72AF;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.calendar-schedule-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 11px;
+    margin-top: 10px;
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+}
+
+.calendar-schedule-item strong {
+    color: #142D4E;
+    font-size: 12px;
+}
+
+.calendar-schedule-item small,
+.calendar-schedule-item span {
+    color: #667085;
+    font-size: 11px;
+}
+
+/* ==========================================
+   HALAMAN PELAPORAN & REKAPITULASI
+========================================== */
+
+.reporting-page {
+    width: 100%;
+    padding-bottom: 25px;
+}
+
+/* KARTU RINGKASAN */
+.report-summary-card {
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 14px;
+    padding: 18px;
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 3px 12px rgba(20, 45, 78, 0.04);
+    transition: 0.2s ease;
+}
+
+.report-summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(20, 45, 78, 0.08);
+}
+
+.report-summary-icon {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.report-summary-icon.total {
+    background: #eaf0f8;
+    color: #142D4E;
+}
+
+.report-summary-icon.tepat {
+    background: #e7f5ed;
+    color: #218653;
+}
+
+.report-summary-icon.terlambat {
+    background: #fff4df;
+    color: #d18a18;
+}
+
+.report-summary-icon.tidak-hadir {
+    background: #fdeaea;
+    color: #d84b4b;
+}
+
+.report-summary-card p {
+    color: #718096;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.report-summary-card h3 {
+    color: #142D4E;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* PANEL RIWAYAT */
+.reporting-table-panel {
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(20, 45, 78, 0.04);
+}
+
+.reporting-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.reporting-heading h5 {
+    color: #142D4E;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.reporting-heading p {
+    color: #8491a5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* FILTER */
+.reporting-page .form-control,
+.reporting-page .form-select {
+    min-height: 42px;
+    border: 1px solid #dfe5ee;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #34445b;
+    box-shadow: none;
+}
+
+.reporting-page .form-control:focus,
+.reporting-page .form-select:focus {
+    border-color: #3F72AF;
+    box-shadow: 0 0 0 3px rgba(63, 114, 175, 0.10);
+}
+
+.reporting-page .btn-primary {
+    background: #3F72AF;
+    border-color: #3F72AF;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.reporting-page .btn-primary:hover {
+    background: #142D4E;
+    border-color: #142D4E;
+}
+
+.reporting-page .btn-light {
+    background: #f3f6fa;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    color: #52647c;
+}
+
+/* TABEL */
+.reporting-table {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.reporting-table thead th {
+    background: #f4f7fb;
+    color: #52647c;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 14px 12px;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.reporting-table tbody td {
+    padding: 14px 12px;
+    color: #46566c;
+    border-bottom: 1px solid #edf0f5;
+    vertical-align: middle;
+}
+
+.reporting-table tbody tr:hover {
+    background: #f8faff;
+}
+
+.reporting-table tbody strong {
+    color: #142D4E;
+    font-size: 13px;
+}
+
+.reporting-table .badge {
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* DATA KOSONG */
+.reporting-table tbody td[colspan] {
+    color: #8794a7;
+    font-size: 13px;
+}
+
+/* PAGINATION */
+.reporting-table-panel .pagination {
+    justify-content: flex-end;
+}
+
+.reporting-table-panel .page-link {
+    color: #3F72AF;
+    border-color: #e5eaf1;
+    font-size: 12px;
+}
+
+.reporting-table-panel .page-item.active .page-link {
+    background: #3F72AF;
+    border-color: #3F72AF;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .reporting-table-panel {
+        padding: 15px;
+    }
+
+    .report-summary-card {
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .report-summary-icon {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: 18px;
+    }
+
+    .report-summary-card h3 {
+        font-size: 21px;
+    }
+}
+
+/* Penyesuaian ukuran halaman Pelaporan */
+.reporting-page .report-summary-card {
+    min-height: 92px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    gap: 12px;
+}
+
+.reporting-page .report-summary-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.reporting-page .report-summary-card p {
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.reporting-page .report-summary-card h3 {
+    font-size: 21px;
+}
+
+.reporting-page .reporting-table-panel {
+    padding: 20px;
+}
+
+.reporting-page .reporting-heading {
+    margin-bottom: 16px;
+}
+
+.reporting-page .row.g-3 {
+    --bs-gutter-y: 12px;
+}
+
+/* ==========================================
+   FORM TAMBAH PELAPORAN - COMPACT UI
+========================================== */
+
+.reporting-page {
+    font-size: 13px;
+}
+
+/* Panel formulir */
+.reporting-page .reporting-table-panel {
+    padding: 22px 24px;
+    border-radius: 12px;
+}
+
+/* Judul formulir */
+.reporting-page .reporting-heading {
+    margin-bottom: 22px;
+}
+
+.reporting-page .reporting-heading h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.reporting-page .reporting-heading p {
+    font-size: 12px;
+}
+
+/* Label input */
+.reporting-page .form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #34445b;
+    margin-bottom: 7px;
+}
+
+/* Input dan select */
+.reporting-page .form-control,
+.reporting-page .form-select {
+    min-height: 40px;
+    padding: 9px 12px;
+    font-size: 13px;
+    border-radius: 8px;
+    border-color: #dfe5ee;
+}
+
+/* Textarea */
+.reporting-page textarea.form-control {
+    min-height: 105px;
+    resize: vertical;
+}
+
+/* Keterangan kecil */
+.reporting-page small,
+.reporting-page .text-muted {
+    font-size: 11px !important;
+}
+
+/* Baris formulir */
+.reporting-page .mb-3 {
+    margin-bottom: 16px !important;
+}
+
+.reporting-page .mb-4 {
+    margin-bottom: 18px !important;
+}
+
+/* Catatan informasi */
+.reporting-page .schedule-form-note {
+    padding: 12px 15px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* Tombol */
+.reporting-page .schedule-form-actions .btn {
+    min-height: 38px;
+    padding: 8px 16px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* Jarak kolom */
+.reporting-page .row {
+    --bs-gutter-x: 18px;
+}
+.thinkpas-dashboard .sidebar .sidebar-brand {
+    height: 110px !important;
+    min-height: 110px !important;
+    padding: 0 8px 15px !important;
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+.thinkpas-dashboard .sidebar .sidebar-brand .thinkpas-logo {
+    width: 235px !important;
+    height: 95px !important;
+    max-width: 100% !important;
+    object-fit: contain;
+    transform: translateY(-8px) !important;
+}
+
+/* =========================================
+   FIX SIDEBAR THINKPAS - TOMBOL KELUAR
+   Tetap terlihat tanpa mengikuti panjang konten
+========================================= */
+
+@media (min-width: 701px) {
+
+    .thinkpas-dashboard {
+        height: 100vh;
+        min-height: 100vh;
+        overflow: hidden;
+    }
+
+    .thinkpas-dashboard > .sidebar {
+        height: 100vh;
+        min-height: 100vh;
+        flex-shrink: 0;
+        position: sticky;
+        top: 0;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .thinkpas-dashboard > .sidebar .sidebar-logout {
+        margin-top: auto;
+    }
+
+    .thinkpas-dashboard > .dashboard-main {
+        height: 100vh;
+        min-height: 0;
+        overflow-y: auto;
+        flex: 1;
+    }
+
+}
+
+/* MEMPERBESAR DAN MENEBALKAN TULISAN SIDEBAR */
+/* Hanya mengubah tipografi, tidak mengubah tata letak */
+
+.thinkpas-dashboard .sidebar-label {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+}
+
+.thinkpas-dashboard .sidebar-menu .menu-link {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.thinkpas-dashboard .sidebar-menu .menu-link i {
+    font-size: 17px;
+}
+/* Tipografi tombol Keluar */
+.thinkpas-dashboard .sidebar-logout .menu-link {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.thinkpas-dashboard .sidebar-logout .menu-link i {
+    font-size: 17px !important;
+}
+
+/* =========================================
+   PERBAIKAN TAMPILAN LOGIN THINKPAS
+========================================= */
+
+.login-wrapper {
+    min-height: 100vh;
+    width: 100%;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F4F7FB;
+    overflow: hidden;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1180px;
+    min-height: 680px;
+    display: grid;
+    grid-template-columns: 1.45fr 0.85fr;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(20, 45, 78, 0.10);
+}
+
+/* PANEL KIRI */
+.login-left {
+    position: relative;
+    min-width: 0;
+    min-height: 680px;
+    padding: 45px 55px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #142D4E, #3F72AF);
+}
+
+/* LOGO */
+.login-brand {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+}
+
+.login-logo {
+    display: block;
+    width: 220px !important;
+    height: 85px !important;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* TEKS INTRO */
+.login-intro {
+    position: relative;
+    z-index: 3;
+    margin-top: 65px;
+    color: #ffffff;
+}
+
+.login-label {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #DBE2EF;
+    margin-bottom: 15px;
+}
+
+.login-intro h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+}
+
+.intro-line {
+    width: 65px;
+    height: 4px;
+    border-radius: 10px;
+    background: #ffffff;
+    margin-top: 22px;
+}
+
+/* FOTO GEDUNG */
+.login-photo {
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    width: 72%;
+    height: 42%;
+    overflow: hidden;
+    clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.login-building-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.login-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(20, 45, 78, 0.85),
+        rgba(20, 45, 78, 0.05)
+    );
+}
+
+.login-institution {
+    position: absolute;
+    z-index: 2;
+    bottom: 22px;
+    left: 35px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* PANEL KANAN */
+.login-right {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+    background: #ffffff;
+}
+
+.login-form-wrapper {
+    width: 100%;
+    max-width: 360px;
+}
+
+/* JUDUL LOGIN */
+.welcome-heading {
+    margin-bottom: 38px;
+}
+
+.welcome-heading h2 {
+    color: #142D4E;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.welcome-heading p {
+    color: #7A8798;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* LABEL FORM */
+.login-form-wrapper .form-label {
+    color: #142D4E;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+/* INPUT */
+.login-input {
+    height: 50px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.login-input .input-group-text {
+    background: #ffffff;
+    border: 1px solid #DBE2EF;
+    color: #3F72AF;
+    padding: 0 15px;
+}
+
+.login-input .form-control {
+    height: 50px;
+    border: 1px solid #DBE2EF;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.login-input .form-control:focus {
+    border-color: #3F72AF;
+    box-shadow: 0 0 0 3px rgba(63, 114, 175, 0.12);
+}
+
+.login-input .input-group-text:first-child {
+    border-right: 0;
+}
+
+.login-input .form-control {
+    border-left: 0;
+}
+
+.password-toggle {
+    cursor: pointer;
+}
+
+/* TOMBOL MASUK */
+.btn-login {
+    height: 50px;
+    border-radius: 30px;
+    background: #3F72AF;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    transition: 0.2s ease;
+}
+
+.btn-login:hover {
+    background: #142D4E;
+    color: #ffffff;
+}
+
+/* FOOTER */
+.login-footer {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 55px;
+    color: #142D4E;
+}
+
+.login-footer > i {
+    font-size: 27px;
+}
+
+.login-footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.login-footer strong {
+    font-size: 12px;
+}
+
+.login-footer small {
+    font-size: 11px;
+    color: #7A8798;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .login-wrapper {
+        padding: 15px;
+        overflow: auto;
+    }
+
+    .login-container {
+        max-width: 480px;
+        min-height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .login-left {
+        min-height: 390px;
+        padding: 30px;
+    }
+
+    .login-logo {
+        width: 180px !important;
+        height: 65px !important;
+    }
+
+    .login-intro {
+        margin-top: 35px;
+    }
+
+    .login-intro h1 {
+        font-size: 32px;
+    }
+
+    .login-photo {
+        width: 65%;
+        height: 35%;
+    }
+
+    .login-right {
+        padding: 40px 30px;
+    }
+
+    .welcome-heading h2 {
+        font-size: 27px;
+    }
+
+    .login-footer {
+        margin-top: 35px;
+    }
+}
+
+/* ==========================================
+   LOGIN THINKPAS - COMPACT VERSION
+========================================== */
+
+@media (min-width: 769px) {
+
+    .login-wrapper {
+        min-height: 100vh;
+        height: 100vh;
+        padding: 20px;
+        overflow: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 1050px;
+        height: 600px;
+        min-height: 0;
+        grid-template-columns: 1.15fr 0.85fr;
+        border-radius: 16px;
+    }
+
+    /* PANEL KIRI */
+    .login-left {
+        min-height: 0;
+        padding: 35px 40px;
+    }
+
+    .login-logo {
+        width: 165px !important;
+        height: 65px !important;
+        object-fit: contain;
+        object-position: left center;
+    }
+
+    .login-intro {
+        margin-top: 45px;
+    }
+
+    .login-label {
+        font-size: 12px;
+        padding: 8px 14px;
+        margin-bottom: 12px;
+    }
+
+    .login-intro h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .intro-line {
+        width: 50px;
+        height: 3px;
+        margin-top: 18px;
+    }
+
+    .login-photo {
+        width: 75%;
+        height: 35%;
+    }
+
+    .login-institution {
+        bottom: 16px;
+        left: 30px;
+        font-size: 11px;
+    }
+
+    /* PANEL KANAN */
+    .login-right {
+        padding: 35px;
+    }
+
+    .login-form-wrapper {
+        max-width: 320px;
+    }
+
+    .welcome-heading {
+        margin-bottom: 28px;
+    }
+
+    .welcome-heading h2 {
+        font-size: 27px;
+        margin-bottom: 6px;
+    }
+
+    .welcome-heading p {
+        font-size: 13px;
+    }
+
+    .login-form-wrapper .form-label {
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .login-form-wrapper .mb-3 {
+        margin-bottom: 18px !important;
+    }
+
+    .login-form-wrapper .mb-4 {
+        margin-bottom: 22px !important;
+    }
+
+    .login-input,
+    .login-input .form-control {
+        height: 44px;
+    }
+
+    .login-input .input-group-text {
+        padding: 0 12px;
+        font-size: 14px;
+    }
+
+    .login-input .form-control {
+        font-size: 13px;
+    }
+
+    .btn-login {
+        height: 44px;
+        font-size: 13px;
+    }
+
+    .login-footer {
+        margin-top: 38px;
+        gap: 10px;
+    }
+
+    .login-footer > i {
+        font-size: 23px;
+    }
+
+    .login-footer strong {
+        font-size: 11px;
+    }
+
+    .login-footer small {
+        font-size: 10px;
+    }
+}
+
+/* LAPTOP DENGAN TINGGI LAYAR PENDEK */
+@media (min-width: 769px) and (max-height: 700px) {
+    .login-container {
+        height: 540px;
+    }
+
+    .login-intro {
+        margin-top: 25px;
+    }
+
+    .login-photo {
+        height: 30%;
+    }
+
+    .login-footer {
+        margin-top: 25px;
+    }
+}
+
+/* ==========================================
+   POSISI LOGO DAN FOTO LOGIN THINKPAS
+========================================== */
+
+/* PANEL KIRI */
+.login-left {
+    position: relative;
+    overflow: hidden;
+    padding: 35px 40px;
+}
+
+/* LOGO THINKPAS */
+.login-brand {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.login-brand .login-logo {
+    width: 210px !important;
+    height: 85px !important;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+    display: block;
+}
+
+/* TEKS SLOGAN */
+.login-intro {
+    position: relative;
+    z-index: 3;
+    margin-top: 35px;
+}
+
+.login-intro h1 {
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+/* FOTO GEDUNG BAPAS */
+.login-photo {
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    width: 68%;
+    height: 32%;
+    overflow: hidden;
+    clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.login-building-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+/* LAPISAN GELAP FOTO */
+.login-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(20, 45, 78, 0.75),
+        rgba(20, 45, 78, 0.02)
+    );
+}
+
+/* IDENTITAS BAPAS */
+.login-institution {
+    position: absolute;
+    z-index: 2;
+    left: 35px;
+    right: 15px;
+    bottom: 15px;
+    font-size: 11px;
+    color: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .login-brand .login-logo {
+        width: 175px !important;
+        height: 70px !important;
+    }
+
+    .login-intro {
+        margin-top: 25px;
+    }
+
+    .login-photo {
+        width: 70%;
+        height: 30%;
+    }
+}
+
+/* ==========================================
+   FINAL ADJUSTMENT FOTO LOGIN THINKPAS
+========================================== */
+
+.login-left {
+    position: relative;
+    overflow: hidden;
+}
+
+/* FOTO BAPAS DIPERBESAR */
+.login-photo {
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    width: 82%;
+    height: 43%;
+    overflow: hidden;
+
+    clip-path: polygon(
+        12% 0,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* POSISI GAMBAR */
+.login-building-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+}
+
+/* OVERLAY FOTO */
+.login-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(20, 45, 78, 0.85),
+        rgba(20, 45, 78, 0.05)
+    );
+}
+
+/* NAMA INSTANSI DI ATAS FOTO */
+.login-institution {
+    position: absolute;
+    z-index: 3;
+    left: 40px;
+    right: 20px;
+    bottom: 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* TEKS TETAP DI ATAS FOTO */
+.login-brand,
+.login-intro {
+    position: relative;
+    z-index: 4;
+}
+
+
+
+/* ==========================================
+   THINKPAS LOGIN - FULL FOTO BAPAS
+========================================== */
+
+/* PANEL KIRI */
+.login-left {
+    position: relative;
+    overflow: hidden;
+    background: #142D4E;
+}
+
+/* FOTO GEDUNG MEMENUHI SELURUH PANEL */
+.login-photo {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    transform: none !important;
+    clip-path: none !important;
+    overflow: hidden;
+    z-index: 0;
+}
+
+/* GAMBAR GEDUNG */
+.login-building-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+}
+
+/* OVERLAY NAVY LEBIH TRANSPARAN */
+.login-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(20, 45, 78, 0.62),
+        rgba(20, 45, 78, 0.38)
+    );
+    z-index: 1;
+}
+
+/* LOGO THINKPAS */
+.login-brand {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.login-brand .login-logo {
+    width: 280px !important;
+    height: 115px !important;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* TEKS INTRO */
+.login-intro {
+    position: relative;
+    z-index: 5;
+    margin-top: 35px;
+}
+
+/* IDENTITAS BAPAS */
+.login-institution {
+    position: absolute;
+    z-index: 3;
+    left: 35px;
+    right: 25px;
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .login-brand .login-logo {
+        width: 220px !important;
+        height: 90px !important;
+    }
+}
+
+/* =========================================
+   THINKPAS - HALAMAN PENGINGAT
+========================================= */
+
+.pengingat-page {
+    width: 100%;
+}
+
+/* STATISTIK */
+
+.pengingat-stat-card {
+    background: #fff;
+    border: 1px solid #dbe2ef;
+    border-radius: 17px;
+    padding: 20px;
+    min-height: 108px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.2s ease;
+}
+
+.pengingat-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(20, 45, 78, 0.07);
+}
+
+.pengingat-stat-icon {
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.pengingat-stat-icon.icon-blue {
+    background: #d8e8fb;
+    color: #3f72af;
+}
+
+.pengingat-stat-icon.icon-green {
+    background: #c8e9c5;
+    color: #439b4c;
+}
+
+.pengingat-stat-icon.icon-orange {
+    background: #ffe2bd;
+    color: #d58a28;
+}
+
+.pengingat-stat-card span {
+    display: block;
+    color: #526782;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.pengingat-stat-card h3 {
+    margin: 0;
+    color: #142d4e;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* CARD UTAMA */
+
+.pengingat-card {
+    background: #fff;
+    border: 1px solid #dbe2ef;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(20, 45, 78, 0.035);
+}
+
+.pengingat-card-header {
+    padding: 21px 25px;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+.pengingat-card-header h5 {
+    color: #142d4e;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.pengingat-card-header h5 i {
+    color: #3f72af;
+    margin-right: 7px;
+}
+
+.pengingat-card-header p {
+    color: #8492a6;
+    font-size: 13px;
+    margin: 0;
+}
+
+.pengingat-card-body {
+    padding: 24px 25px;
+}
+
+/* FILTER DAN PENCARIAN */
+
+.pengingat-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pengingat-search,
+.pengingat-date {
+    position: relative;
+    flex: 1;
+    min-width: 190px;
+}
+
+.pengingat-search i,
+.pengingat-date i {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8a9bb0;
+    z-index: 2;
+}
+
+.pengingat-search .form-control,
+.pengingat-date .form-control {
+    height: 43px;
+    border: 1px solid #dbe2ef;
+    border-radius: 9px;
+    padding-left: 38px;
+    font-size: 13px;
+    color: #142d4e;
+    box-shadow: none;
+}
+
+.pengingat-search .form-control:focus,
+.pengingat-date .form-control:focus {
+    border-color: #3f72af;
+    box-shadow: 0 0 0 3px rgba(63, 114, 175, 0.10);
+}
+
+.pengingat-btn-search {
+    height: 43px;
+    padding: 0 19px;
+    background: #3f72af;
+    color: #fff;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pengingat-btn-search:hover {
+    background: #142d4e;
+    color: #fff;
+}
+
+.pengingat-btn-reset {
+    height: 43px;
+    display: flex;
+    align-items: center;
+    padding: 0 17px;
+    border: 1px solid #dbe2ef;
+    color: #526782;
+    border-radius: 9px;
+    font-size: 13px;
+    background: #fff;
+}
+
+.pengingat-btn-reset:hover {
+    background: #f4f7fb;
+    color: #142d4e;
+}
+
+/* TABEL */
+
+.pengingat-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pengingat-table {
+    min-width: 850px;
+    margin-bottom: 0;
+}
+
+.pengingat-table thead th {
+    background: #f5f8fc;
+    color: #526782;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 14px 12px;
+    border-bottom: 1px solid #dbe2ef;
+    white-space: nowrap;
+}
+
+.pengingat-table tbody td {
+    color: #40536b;
+    font-size: 13px;
+    padding: 14px 12px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.pengingat-table tbody tr:hover {
+    background: #f8faff;
+}
+
+.pengingat-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* IDENTITAS KLIEN DAN PK */
+
+.pengingat-person {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 150px;
+}
+
+.pengingat-avatar {
+    width: 37px;
+    height: 37px;
+    min-width: 37px;
+    border-radius: 11px;
+    background: #dceafa;
+    color: #3f72af;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+}
+
+.pengingat-avatar.avatar-pk {
+    background: #e8e2fa;
+    color: #7862b5;
+}
+
+.pengingat-person strong {
+    display: block;
+    color: #142d4e;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.pengingat-person small {
+    display: block;
+    color: #8a97a9;
+    font-size: 11px;
+}
+
+/* INFORMASI JADWAL */
+
+.pengingat-date-info strong {
+    display: block;
+    color: #142d4e;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.pengingat-date-info span {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: #8492a6;
+    font-size: 11px;
+}
+
+/* TOMBOL WHATSAPP */
+
+.pengingat-btn-wa {
+    background: #e5f5e9;
+    border: 1px solid #c8e9d0;
+    color: #258347;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pengingat-btn-wa:hover {
+    background: #258347;
+    color: #fff;
+    border-color: #258347;
+}
+
+.pengingat-badge-empty {
+    display: inline-block;
+    padding: 6px 9px;
+    background: #f1f3f6;
+    color: #8492a6;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+/* DATA KOSONG */
+
+.pengingat-empty {
+    text-align: center;
+    padding: 45px 20px;
+    max-width: 440px;
+    margin: auto;
+}
+
+.pengingat-empty-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 18px;
+    background: #edf3fb;
+    color: #8ba9cc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.pengingat-empty h6 {
+    color: #142d4e;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.pengingat-empty p {
+    color: #8a97a9;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* PAGINATION */
+
+.pengingat-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+}
+
+.pengingat-pagination small {
+    color: #8492a6;
+    font-size: 12px;
+}
+
+.pengingat-pagination .pagination {
+    margin: 0;
+}
+
+.pengingat-pagination .page-link {
+    color: #3f72af;
+    border-color: #dbe2ef;
+    font-size: 12px;
+}
+
+.pengingat-pagination .active > .page-link {
+    background: #3f72af;
+    border-color: #3f72af;
+    color: #fff;
+}
+
+/* INFORMASI WHATSAPP */
+
+.pengingat-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #f0f6fd;
+    border: 1px solid #d7e6f7;
+    border-radius: 11px;
+    padding: 14px 16px;
+    margin-top: 23px;
+    color: #3f72af;
+}
+
+.pengingat-info > i {
+    font-size: 19px;
+    margin-top: 1px;
+}
+
+.pengingat-info strong {
+    display: block;
+    color: #142d4e;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.pengingat-info p {
+    color: #657991;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .pengingat-card-body {
+        padding: 17px;
+    }
+
+    .pengingat-card-header {
+        padding: 18px;
+    }
+
+    .pengingat-filter {
+        align-items: stretch;
+    }
+
+    .pengingat-search,
+    .pengingat-date {
+        flex-basis: 100%;
+    }
+
+    .pengingat-btn-search,
+    .pengingat-btn-reset {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .pengingat-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* STATISTIK PENGINGAT - MINI COMPACT */
+
+.pengingat-page > .row.g-3.mb-4 {
+    width: 100% !important;
+    max-width: 850px !important;
+    margin: 0 0 18px 0 !important;
+}
+
+.pengingat-page > .row.g-3.mb-4 > div {
+    flex: 0 0 33.3333% !important;
+    max-width: 33.3333% !important;
+    padding: 0 6px !important;
+}
+
+.pengingat-stat-card {
+    height: 82px !important;
+    min-height: 82px !important;
+    padding: 10px 13px !important;
+    gap: 10px !important;
+    border-radius: 13px !important;
+}
+
+.pengingat-stat-icon {
+    width: 43px !important;
+    height: 43px !important;
+    min-width: 43px !important;
+    border-radius: 10px !important;
+    font-size: 17px !important;
+}
+
+.pengingat-stat-card span {
+    font-size: 11px !important;
+    margin-bottom: 2px !important;
+}
+
+.pengingat-stat-card h3 {
+    font-size: 21px !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 768px) {
+    .pengingat-page > .row.g-3.mb-4 {
+        max-width: 100% !important;
+    }
+
+    .pengingat-page > .row.g-3.mb-4 > div {
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+/* =========================================
+   THINKPAS - NOTIFICATION DROPDOWN
+========================================= */
+
+.notification-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.notification-button {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border: none;
+    background: transparent;
+    color: #526782;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.notification-button:hover {
+    background: #edf3fb;
+    color: #142d4e;
+}
+
+.notification-button > i {
+    font-size: 21px;
+}
+
+.notification-count {
+    position: absolute;
+    top: 1px;
+    right: 0;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 20px;
+    background: #e34d59;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+}
+
+/* DROPDOWN */
+
+.notification-dropdown {
+    position: absolute;
+    top: calc(100% + 13px);
+    right: -12px;
+    width: 360px;
+    max-width: calc(100vw - 30px);
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 12px 35px rgba(20, 45, 78, 0.15);
+    z-index: 1050;
+    display: none;
+    overflow: hidden;
+}
+
+.notification-dropdown.show {
+    display: block;
+    animation: notificationFade 0.18s ease;
+}
+
+@keyframes notificationFade {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADER DROPDOWN */
+
+.notification-dropdown-header {
+    padding: 17px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.notification-dropdown-header h6 {
+    margin: 0 0 3px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #142d4e;
+}
+
+.notification-dropdown-header small {
+    font-size: 11px;
+    color: #8a97a9;
+}
+
+.notification-read-all {
+    border: none;
+    background: transparent;
+    color: #3f72af;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.notification-read-all:hover {
+    color: #142d4e;
+    text-decoration: underline;
+}
+
+/* DAFTAR NOTIFIKASI */
+
+.notification-list {
+    max-height: 390px;
+    overflow-y: auto;
+}
+
+.notification-item-form {
+    margin: 0;
+}
+
+.notification-item {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 14px 16px;
+    border: none;
+    border-bottom: 1px solid #f0f2f6;
+    background: white;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.notification-item:hover {
+    background: #f7f9fc;
+}
+
+.notification-item.is-unread {
+    background: #f4f8fd;
+}
+
+.notification-item.is-read {
+    opacity: 0.75;
+}
+
+/* ICON NOTIFIKASI */
+
+.notification-item-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 11px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.notification-item-icon.today {
+    background: #fff0d9;
+    color: #d58a28;
+}
+
+.notification-item-icon.upcoming {
+    background: #e1edfc;
+    color: #3f72af;
+}
+
+.notification-item-icon.late {
+    background: #fce5e5;
+    color: #d9534f;
+}
+
+.notification-item-icon.default {
+    background: #edf1f7;
+    color: #526782;
+}
+
+/* ISI NOTIFIKASI */
+
+.notification-item-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-item-content strong {
+    display: block;
+    color: #142d4e;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.notification-message {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.notification-item-content small {
+    display: block;
+    margin-top: 6px;
+    color: #9aa6b5;
+    font-size: 10px;
+}
+
+.notification-unread-dot {
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    border-radius: 50%;
+    background: #3f72af;
+    margin-top: 5px;
+}
+
+/* KOSONG */
+
+.notification-empty {
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 7px;
+}
+
+.notification-empty i {
+    font-size: 29px;
+    color: #a6b7cc;
+}
+
+.notification-empty strong {
+    font-size: 13px;
+    color: #142d4e;
+}
+
+.notification-empty span {
+    font-size: 11px;
+    color: #8a97a9;
+}
+
+/* FOOTER */
+
+.notification-dropdown-footer {
+    padding: 12px;
+    background: #f8fafd;
+    text-align: center;
+    border-top: 1px solid #edf0f5;
+}
+
+.notification-dropdown-footer span {
+    font-size: 10px;
+    color: #8a97a9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+    .notification-dropdown {
+        right: -65px;
+        width: 330px;
+    }
+}
+/* Tombol Kembali Data PK */
+.pk-back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    height: 46px;
+    padding: 0 16px;
+
+    background-color: #ffffff;
+    color: #142D4E !important;
+    border: 1px solid #D6DFEA;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+.pk-back-button:hover {
+    background-color: #F4F7FB;
+    color: #142D4E !important;
+    border-color: #142D4E;
+}
+
+.pk-back-button i {
+    font-size: 15px;
+}
+/* Pencarian Data Klien - compact */
+.client-search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 20px;
+    width: 100%;
+}
+
+.client-search-form .search-box {
+    flex: 1;
+    min-width: 0;
+    height: 40px !important;
+    min-height: 40px !important;
+    padding: 0 12px !important;
+    display: flex;
+    align-items: center;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+.client-search-form .search-box i {
+    font-size: 16px !important;
+    margin-right: 8px;
+}
+
+.client-search-form .search-box input {
+    height: 38px !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    line-height: normal !important;
+}
+
+.client-search-form button {
+    height: 40px !important;
+    min-height: 40px !important;
+    padding: 0 16px !important;
+    border-radius: 9px;
+    font-size: 14px !important;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.client-search-form button i {
+    font-size: 14px !important;
+}
+
+/* ========================================
+   DROPDOWN PROFIL THINKPAS
+======================================== */
+
+.profile-dropdown-wrapper {
+    position: relative;
+}
+
+.profile-dropdown-toggle {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    text-align: left;
+    background: #ffffff;
+}
+
+.profile-dropdown-toggle:hover {
+    background: #f8faff;
+}
+
+.profile-chevron {
+    font-size: 12px;
+    color: #64748b;
+    margin-left: 8px;
+    transition: transform 0.2s ease;
+}
+
+.profile-dropdown-toggle[aria-expanded="true"] .profile-chevron {
+    transform: rotate(180deg);
+}
+
+.profile-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 245px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 8px;
+    box-shadow: 0 10px 30px rgba(20, 45, 78, 0.14);
+    z-index: 1100;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.2s ease;
+}
+
+.profile-dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.profile-dropdown-heading {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    gap: 4px;
+}
+
+.profile-dropdown-heading strong {
+    color: #142d4e;
+    font-size: 14px;
+}
+
+.profile-dropdown-heading small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.profile-dropdown-divider {
+    height: 1px;
+    background: #e9edf3;
+    margin: 5px 0;
+}
+
+.profile-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    padding: 11px 12px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #334155;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+.profile-dropdown-item i {
+    font-size: 17px;
+}
+
+.profile-dropdown-item:hover,
+.profile-dropdown-item.active {
+    background: #edf4ff;
+    color: #3f72af;
+}
+
+.profile-dropdown-item.profile-logout {
+    color: #dc3545;
+}
+
+.profile-dropdown-item.profile-logout:hover {
+    background: #fff1f2;
+    color: #dc3545;
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+    .profile-dropdown-menu {
+        width: 220px;
+    }
+
+    .profile-chevron {
+        margin-left: 3px;
+    }
+}
